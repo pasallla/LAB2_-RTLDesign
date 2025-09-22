@@ -48,11 +48,13 @@ gcd = Rx
   * `oc_busy`: busy signal (high while the GCD is being calculated).
 
 <!-- Add image with the block diagram -->
-![Block Diagram](imgs/block_gcd.svg)
+<!-- ![Block Diagram](imgs/block_gcd.svg) -->
+<img src="imgs/block_gcd.svg" alt="Block Diagram" width="500"/>
 Figure 1: Block Diagram of the GCD Processor
 
 <!-- Add image with the timing diagram -->
-![Timing Diagram](imgs/time_diagram_gcd.svg)
+<!-- ![Timing Diagram](imgs/time_diagram_gcd.svg) -->
+<img src="imgs/time_diagram_gcd.svg" alt="Timing Diagram" width="500"/>
 Figure 2: Timing Diagram of the GCD Processor
 
 ## 3. Lab Procedure
