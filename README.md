@@ -47,6 +47,14 @@ gcd = Rx
   * `oc_val`: output valid (high for one cycle when result is ready).
   * `oc_busy`: busy signal (high while the GCD is being calculated).
 
+<!-- Add image with the block diagram -->
+![Block Diagram](imgs/block_gcd.svg)
+Figure 1: Block Diagram of the GCD Processor
+
+<!-- Add image with the timing diagram -->
+![Timing Diagram](imgs/time_diagram_gcd.svg)
+Figure 2: Timing Diagram of the GCD Processor
+
 ## 3. Lab Procedure
 
 ### Step 1: Describe the System’s Behavior
